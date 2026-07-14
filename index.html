@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="日本の電話番号を、番号種別や地域に合わせてハイフン付き表記へ変換します。" />
+    <title>電話番号フォーマッター</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">PHONE NUMBER FORMATTER</div>
+        <h1>電話番号を、<br />見やすい表記へ。</h1>
+        <p class="lead">ハイフンなしの日本の電話番号を入力すると、番号種別や地域に合わせて整形します。</p>
+
+        <form id="converter" class="converter">
+          <label for="phone">電話番号</label>
+          <div class="input-row">
+            <input id="phone" inputmode="tel" autocomplete="tel" placeholder="例：0312345678" aria-describedby="phone-note" />
+            <button id="submit" disabled type="submit">準備中</button>
+          </div>
+          <p id="phone-note" class="note">全角数字や既存のハイフンが含まれていても入力できます。</p>
+        </form>
+
+        <div id="result" class="result" aria-live="polite">
+          <p class="empty">電話番号データを読み込んでいます</p>
+        </div>
+      </section>
+      <footer>入力した電話番号は外部へ送信されません。</footer>
+    </main>
+    <script src="./data/subfile_city.js" defer></script>
+    <script src="./data/subfile_other.js" defer></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
